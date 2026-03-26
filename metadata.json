@@ -1,0 +1,5 @@
+{
+  "name": "HabiT TRACKER",
+  "description": "A production-ready habit tracker with streaks, analytics, and Supabase integration.",
+  "requestFramePermissions": []
+}
